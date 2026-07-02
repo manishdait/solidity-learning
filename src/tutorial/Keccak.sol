@@ -5,6 +5,9 @@ pragma solidity ^0.8;
     Keccak256 Hash
     - take any size output and return fixed size data
     - keccak256(abi.encodePacked("Hello", uint(1), address(0x1))), give  32 byte hash
+
+    encodePacked(string, string) - concat string sometime cause collision eg aa, bb and  a, abb;
+    - use encode() for more than 1 dynamic data type.
 */
 contract Keccak {
     function generateHash(string memory _text, uint256 _num, address _addr) public pure returns (bytes32) {
