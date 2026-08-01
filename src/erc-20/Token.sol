@@ -92,6 +92,7 @@ contract Token is IERC20 {
     function _spendAllowance(address _owner, address _spender, uint256 _amount) internal {
         uint256 currentAllowance = allowance(_owner, _spender);
 
+        // Unlimited Allowance check
         if (currentAllowance != type(uint256).max) {
             require(currentAllowance >= _amount, "Not enough allowance");
             unchecked {
