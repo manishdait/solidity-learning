@@ -7,3 +7,4 @@ libs = ["lib"]
 
 [rpc_endpoints]
 hedera = "${HEDERA_RPC_URL}"
+sepolia = "${SEPOLIA_RPC_URL}"
